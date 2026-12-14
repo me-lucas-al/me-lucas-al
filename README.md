@@ -8,6 +8,8 @@ Olá! Sou Lucas Almeida, desenvolvedor Full Stack apaixonado por tecnologia e po
 
 Com experiência sólida em projetos freelance e atuações formais, meu foco é entregar aplicações com alta performance, responsividade e excelente usabilidade.
 
+---
+
 ### Principais tecnologias
 
 #### Frontend
@@ -55,35 +57,3 @@ Com experiência sólida em projetos freelance e atuações formais, meu foco é
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=me.lucasalmeida@gmail.com&su=Assunto%20aqui&body=Escreva%20sua%20mensagem%20aqui)
 [![Currículo PT](https://img.shields.io/badge/Curr%C3%ADculo_PT-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1K9bPvDmNgBeBTb0McZoo8u3OY6Fc0IS0/view?usp=sharing)
 [![Resume EN](https://img.shields.io/badge/Resume_EN-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/125fj6J6rvB_p0lpSMhlSrMDFNGfudgr5/view?usp=sharing)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
